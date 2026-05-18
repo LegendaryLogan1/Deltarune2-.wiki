@@ -1,8 +1,8 @@
-* Chapter 1:
+* Canto 1:
 Only changes to text
-* Chapter 2:
+* Canto 2:
 A lot of changes, and a few secrets.
-* Chapter 3:
+* Canto 3:
 Mostly just with the final fight.
-* Chapter 4:
+* Canto 4:
 Mostly just with the secret boss.
